@@ -1,0 +1,21 @@
+* {
+    box-sizing: border-box:
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef3f8;
+  color: #233238;
+  margin: 0;
+  padding: 40px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 560px;
+  margin: auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(38, 50, 56, 0.15);
+}
